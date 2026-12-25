@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " P ",
+    "PGP",
+    " P "
+  ],
+  "key": {
+    "P": "minecraft:stick",
+    "G": "minecraft:brown_mushroom"
+  },
+  "result": {
+    "id": "gribmod:grib_amulet",
+    "count": 1
+  }
+}
